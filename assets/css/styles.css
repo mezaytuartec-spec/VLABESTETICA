@@ -981,13 +981,6 @@ h1, h2, h3, h4 { font-weight: 200; text-wrap: balance; }
 }
 .equipo-texto p { color: var(--umbra); max-width: 54ch; margin-bottom: 1rem; }
 .equipo .foto { aspect-ratio: 4 / 5; }
-.pendiente-nota {
-  border: 1px dashed color-mix(in srgb, var(--umbra) 55%, transparent);
-  padding: 1rem 1.2rem;
-  margin-top: 1.2rem;
-}
-.pendiente-nota .anota { display: block; margin-bottom: .4rem; color: var(--tinta); }
-.pendiente-nota p { font-size: .92rem; margin: 0; }
 
 /* =============================================================
    17 · PRECIOS Y PROMO (06)
