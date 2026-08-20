@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#F4F0EA"/>
+  <line x1="10" y1="47" x2="54" y2="47" stroke="#C9922E" stroke-width="2"/>
+  <text x="32" y="38" text-anchor="middle"
+        font-family="'Jost','Century Gothic','Futura',sans-serif"
+        font-weight="300" font-size="19" letter-spacing="1.6" fill="#2A2624">VL&#923;B</text>
+</svg>

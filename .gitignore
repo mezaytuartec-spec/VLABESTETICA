@@ -1,0 +1,6 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Carpeta de trabajo (scripts de generación de imágenes, no se sirve en producción)
+tools/images-manifest.json
